@@ -1,0 +1,5 @@
+# TODO: pin version of fastapi !
+fastapi
+sqlalchemy
+uvicorn
+psycopg2-binary
